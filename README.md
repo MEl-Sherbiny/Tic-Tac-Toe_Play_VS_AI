@@ -153,22 +153,22 @@ Try playing on **Hard**, switching between the two algorithms, and comparing the
 
 
 ## How to Run The Game ? 
-in Linux and MacOS make sure that you have Python & tkinter for the UI
-step 1
+in Linux and MacOS make sure that you have Python & tkinter for the UI<br>
+###step 1
 **Linux / Ubuntu - Debian**
 ```bash 
 python3 -c "import tkinter; print(tkinter.TkVersion)"
 ```
-if the output was "No module named 'tkinter'" go to step 2 if ypu have tkinter go to step 3
----
-step 2 
+if the output was "No module named 'tkinter'" go to step 2 if ypu have tkinter go to step 3<br>
+<br>
+###step 2 <br>
 Download tkinter
 **Linux / Ubuntu - Debian**
 ```bash 
 python3 -c "import tkinter; print(tkinter.TkVersion)"
 ```
 ---
-step 3 
+###step 3 <br>
 Run these commands from inside the project folder, where `tic-tac-toe.py` is located. and Have Fun !!
 **Linux / macOS**
 ```bash
