@@ -165,7 +165,7 @@ if the output was "No module named 'tkinter'" go to step 2 if ypu have tkinter g
 Download tkinter
 **Linux / Ubuntu - Debian**
 ```bash 
-python3 -c "import tkinter; print(tkinter.TkVersion)"
+sudo apt install python3-tk
 ```
 ---
 ### Step 3 <br>
