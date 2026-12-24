@@ -169,7 +169,7 @@ sudo apt install python3-tk
 ```
 ---
 ### Step 3 <br>
-Run these commands from inside the project folder, where `tic-tac-toe.py` is located. and Have Fun !!
+Run these commands from inside the project folder, where `tic-tac-toe.py` is located. and Have Fun !!<br>
 **Linux / macOS**
 ```bash
 python3 tic-tac-toe.py
